@@ -1,0 +1,21 @@
+id,name,availability,performance,current_tasks,skill_match,base_score,final_score,skills
+1,Alice,0.95,0.88,0,1.0,0.82,0.82,"python, sql, testing"
+9,Ivan,0.93,0.91,0,0.667,0.827,0.551,"python, testing, ci/cd"
+12,Liam,0.88,0.82,0,0.667,0.762,0.508,"python, sql"
+17,Quinn,0.9,0.76,1,0.667,0.54,0.36,"python, testing"
+4,Dan,0.7,0.65,1,0.667,0.405,0.27,"sql, testing"
+6,Frank,0.9,0.55,0,0.333,0.635,0.212,testing
+19,Sam,0.99,0.45,0,0.333,0.621,0.207,python
+18,Rita,0.55,0.95,2,0.667,0.295,0.197,"sql, testing"
+15,Omar,0.83,0.5,0,0.333,0.582,0.194,sql
+2,Bob,0.8,0.72,1,0.333,0.48,0.16,"python, react"
+13,Mia,0.72,0.74,1,0.333,0.458,0.153,"testing, design"
+10,Judy,0.77,0.69,1,0.333,0.453,0.151,"sql, aws"
+3,Cara,0.6,0.9,2,0.0,0.29,0.0,"docker, kubernetes"
+5,Eve,0.5,0.6,3,0.333,-0.1,0.0,"aws, python"
+7,Grace,0.85,0.78,1,0.0,0.53,0.0,"react, design"
+8,Heidi,0.4,0.5,4,0.0,-0.39,0.0,(none)
+11,Ken,0.66,0.6,2,0.0,0.164,0.0,"linux, docker"
+14,Nina,0.79,0.66,2,0.0,0.246,0.0,"react, aws"
+16,Pete,0.68,0.7,1,0.0,0.422,0.0,"ci/cd, docker"
+20,Tara,0.6,0.8,1,0.0,0.44,0.0,"aws, linux"

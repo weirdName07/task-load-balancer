@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "availability": 0.95,
+    "performance": 0.88,
+    "current_tasks": 0,
+    "skill_match": 1.0,
+    "base_score": 0.82,
+    "final_score": 0.82,
+    "skills": "python, sql, testing"
+  },
+  {
+    "id": 9,
+    "name": "Ivan",
+    "availability": 0.93,
+    "performance": 0.91,
+    "current_tasks": 0,
+    "skill_match": 0.667,
+    "base_score": 0.827,
+    "final_score": 0.551,
+    "skills": "python, testing, ci/cd"
+  },
+  {
+    "id": 12,
+    "name": "Liam",
+    "availability": 0.88,
+    "performance": 0.82,
+    "current_tasks": 0,
+    "skill_match": 0.667,
+    "base_score": 0.762,
+    "final_score": 0.508,
+    "skills": "python, sql"
+  },
+  {
+    "id": 17,
+    "name": "Quinn",
+    "availability": 0.9,
+    "performance": 0.76,
+    "current_tasks": 1,
+    "skill_match": 0.667,
+    "base_score": 0.54,
+    "final_score": 0.36,
+    "skills": "python, testing"
+  },
+  {
+    "id": 4,
+    "name": "Dan",
+    "availability": 0.7,
+    "performance": 0.65,
+    "current_tasks": 1,
+    "skill_match": 0.667,
+    "base_score": 0.405,
+    "final_score": 0.27,
+    "skills": "sql, testing"
+  },
+  {
+    "id": 6,
+    "name": "Frank",
+    "availability": 0.9,
+    "performance": 0.55,
+    "current_tasks": 0,
+    "skill_match": 0.333,
+    "base_score": 0.635,
+    "final_score": 0.212,
+    "skills": "testing"
+  },
+  {
+    "id": 19,
+    "name": "Sam",
+    "availability": 0.99,
+    "performance": 0.45,
+    "current_tasks": 0,
+    "skill_match": 0.333,
+    "base_score": 0.621,
+    "final_score": 0.207,
+    "skills": "python"
+  },
+  {
+    "id": 18,
+    "name": "Rita",
+    "availability": 0.55,
+    "performance": 0.95,
+    "current_tasks": 2,
+    "skill_match": 0.667,
+    "base_score": 0.295,
+    "final_score": 0.197,
+    "skills": "sql, testing"
+  },
+  {
+    "id": 15,
+    "name": "Omar",
+    "availability": 0.83,
+    "performance": 0.5,
+    "current_tasks": 0,
+    "skill_match": 0.333,
+    "base_score": 0.582,
+    "final_score": 0.194,
+    "skills": "sql"
+  },
+  {
+    "id": 2,
+    "name": "Bob",
+    "availability": 0.8,
+    "performance": 0.72,
+    "current_tasks": 1,
+    "skill_match": 0.333,
+    "base_score": 0.48,
+    "final_score": 0.16,
+    "skills": "python, react"
+  },
+  {
+    "id": 13,
+    "name": "Mia",
+    "availability": 0.72,
+    "performance": 0.74,
+    "current_tasks": 1,
+    "skill_match": 0.333,
+    "base_score": 0.458,
+    "final_score": 0.153,
+    "skills": "testing, design"
+  },
+  {
+    "id": 10,
+    "name": "Judy",
+    "availability": 0.77,
+    "performance": 0.69,
+    "current_tasks": 1,
+    "skill_match": 0.333,
+    "base_score": 0.453,
+    "final_score": 0.151,
+    "skills": "sql, aws"
+  },
+  {
+    "id": 3,
+    "name": "Cara",
+    "availability": 0.6,
+    "performance": 0.9,
+    "current_tasks": 2,
+    "skill_match": 0.0,
+    "base_score": 0.29,
+    "final_score": 0.0,
+    "skills": "docker, kubernetes"
+  },
+  {
+    "id": 5,
+    "name": "Eve",
+    "availability": 0.5,
+    "performance": 0.6,
+    "current_tasks": 3,
+    "skill_match": 0.333,
+    "base_score": -0.1,
+    "final_score": 0.0,
+    "skills": "aws, python"
+  },
+  {
+    "id": 7,
+    "name": "Grace",
+    "availability": 0.85,
+    "performance": 0.78,
+    "current_tasks": 1,
+    "skill_match": 0.0,
+    "base_score": 0.53,
+    "final_score": 0.0,
+    "skills": "react, design"
+  },
+  {
+    "id": 8,
+    "name": "Heidi",
+    "availability": 0.4,
+    "performance": 0.5,
+    "current_tasks": 4,
+    "skill_match": 0.0,
+    "base_score": -0.39,
+    "final_score": 0.0,
+    "skills": "(none)"
+  },
+  {
+    "id": 11,
+    "name": "Ken",
+    "availability": 0.66,
+    "performance": 0.6,
+    "current_tasks": 2,
+    "skill_match": 0.0,
+    "base_score": 0.164,
+    "final_score": 0.0,
+    "skills": "linux, docker"
+  },
+  {
+    "id": 14,
+    "name": "Nina",
+    "availability": 0.79,
+    "performance": 0.66,
+    "current_tasks": 2,
+    "skill_match": 0.0,
+    "base_score": 0.246,
+    "final_score": 0.0,
+    "skills": "react, aws"
+  },
+  {
+    "id": 16,
+    "name": "Pete",
+    "availability": 0.68,
+    "performance": 0.7,
+    "current_tasks": 1,
+    "skill_match": 0.0,
+    "base_score": 0.422,
+    "final_score": 0.0,
+    "skills": "ci/cd, docker"
+  },
+  {
+    "id": 20,
+    "name": "Tara",
+    "availability": 0.6,
+    "performance": 0.8,
+    "current_tasks": 1,
+    "skill_match": 0.0,
+    "base_score": 0.44,
+    "final_score": 0.0,
+    "skills": "aws, linux"
+  }
+]

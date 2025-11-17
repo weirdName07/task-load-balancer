@@ -1,0 +1,13 @@
+FROM mysql:8.0
+
+# Copy SQL initialization script
+COPY db/Tables.sql /docker-entrypoint-initdb.d/
+
+# Set environment variables
+ENV MYSQL_ROOT_PASSWORD=password
+ENV MYSQL_DATABASE=task_balancer
+ENV MYSQL_USER=app_user
+ENV MYSQL_PASSWORD=app_password
+
+EXPOSE 3306
+
