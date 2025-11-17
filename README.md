@@ -435,8 +435,6 @@ Full API documentation available at http://your-ip:8000/docs
 - [Algorithms](docs/algorithms.md) - Load balancing algorithm details
 - [Test Plan](docs/test_plan.md) - Testing scenarios and coverage
 - [Runbook](docs/runbook.md) - Operations and troubleshooting
-- [K8s Deployment](docs/k8s_deployment.md) - Kubernetes deployment guide
-- [Asset Page](docs/asset_page.md) - Complete asset documentation
 
 ## CI/CD
 
